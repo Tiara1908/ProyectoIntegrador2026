@@ -35,10 +35,19 @@ import AlumnoInicio from "./Alumno/inicio_alumno";
 import Tareas from "./Alumno/tareas";
 import Examenes from "./Alumno/examenes";
 import Avisos from "./Alumno/avisos";
-import Paicor from "./Alumno/paicor";
+import PaicorAlumno from "./Alumno/paicor";
 import Perfil from "./Alumno/perfil";
+import CalendarioAlumno from "./Alumno/calendario";
 
-
+/* =========================================
+   PÁGINAS DEL Admin
+========================================= */
+import InicioAdmin from "./Administrador/inicio_admin";
+import UsuariosAdmin from "./Administrador/usuarios";
+import CalendarioAdmin from "./Administrador/calendario";
+import AvisosAdmin from "./Administrador/avisosa";
+import PaicorAdmin from "./Administrador/paicor_admin";
+import CargarMenu from "./Administrador/cargar_menu";
 function App() {
  
 
@@ -144,16 +153,17 @@ function App() {
           element={<Avisos />}
         />
 
-        <Route
-          path="/alumno/paicor"
-          element={<Paicor />}
-        />
+    <Route path="/alumno/paicor" element={<PaicorAlumno />} />
+
 
         <Route
           path="/alumno/perfil"
           element={<Perfil />}
         />
-
+<Route
+  path="/alumno/calendario"
+  element={<CalendarioAlumno />}
+/>
 
         {/* =========================================
             PÁGINAS DEL PROFESOR
@@ -186,8 +196,40 @@ function App() {
   element={<PerfilProfesor />}
 />
 
+{/* =========================================
+            PÁGINAS DEL ADMINISTRADOR      
+    ========================================= */}
 
 
+
+<Route
+  path="/admin/inicio_admin"
+  element={<InicioAdmin />}
+/>
+
+<Route
+  path="/admin/usuarios"
+  element={<UsuariosAdmin />}
+/>
+
+
+<Route
+  path="/admin/calendario"
+  element={<CalendarioAdmin />}
+/>
+
+<Route
+  path="/admin/avisos"
+  element={<AvisosAdmin />}
+/>
+<Route
+  path="/admin/paicor"
+  element={<PaicorAdmin />}
+/>
+<Route
+  path="/admin/paicor/cargar-menu"
+  element={<CargarMenu />}
+/>
 
       </Routes>
 
